@@ -32,7 +32,7 @@ pipeline {
         stage('Git: Code Checkout') {
             steps {
                 script{
-                    code_checkout("https://github.com/dipakkokate707-maker/Wanderlust-Mega-Project.git","main")
+                    code_checkout("https://https://github.com/avishkar47/Wanderlust-Mega-Project.git","main")
                 }
             }
         }
